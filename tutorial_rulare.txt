@@ -1,0 +1,11 @@
+Tutorial de rulare a proiectului:
+1.Configurarea cheii gemini:
+    -faceti o copie a fisierul .env.example si redenumiti-l in .env,iar acolo puneti cheia dvs a Google Ai Studio
+    -ex in fisier:GEMINI_API_KEY=cheia dvs
+2.Verificarea fisierului companies.jsonl. Asigurati-va ca aveti fisierul jsonl in fisierul proiectului
+3.Instalarea Librariilor:
+    In terminalul python scrieti pip install -r requirements.txt
+4.In terminal rulati comanda python main.py
+5.La inceput programul va rula interogarile predefinite si poate dura mai mult,dar dupa puteti sa introduceti propriile interogari,iar daca vreti sa opriti programul scrieti exit/leave/quit.
+
+Astept cu drag un feedback si o zi buna :)
